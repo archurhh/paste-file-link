@@ -1,0 +1,10 @@
+{
+  "$schema": "../../node_modules/@bike-outliner/extension-kit/schemas/manifest.schema.json",
+  "description": "Paste a file path copied from Finder as a link, or link selected text to it (Option-Command-V)",
+  "author": "Art Currim",
+  "url": "https://github.com/archurhh/paste-file-link",
+  "version": "0.3.0",
+  "api_version": "0.78.0",
+  "permissions": ["clipboardRead"],
+  "host_permissions": []
+}

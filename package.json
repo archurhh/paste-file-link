@@ -1,0 +1,19 @@
+{
+  "name": "paste-file-link",
+  "version": "0.3.0",
+  "description": "Bike 2 extension: paste a file path copied from Finder as a link, or link selected text to it.",
+  "private": true,
+  "license": "MIT",
+  "author": "Art Currim",
+  "scripts": {
+    "build": "bike-ext build paste-file-link",
+    "install-ext": "bike-ext build paste-file-link --install",
+    "watch": "bike-ext watch paste-file-link"
+  },
+  "devDependencies": {
+    "@bike-outliner/extension-kit": "github:bike-outliner/extension-kit"
+  },
+  "allowScripts": {
+    "esbuild": true
+  }
+}
