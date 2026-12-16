@@ -2,6 +2,8 @@
 
 Link to files on your Mac from [Bike 2](https://www.hogbaysoftware.com/bike/). Copy a file's path in Finder and paste it into Bike as a link. Select some text first and that text becomes the link.
 
+> **You may not need this.** Bike can already link selected text to a file: copy the file in Finder with Command-C, select some text in Bike, and choose **Edit > Paste > Paste as Link** (Option-Command-V). This extension is for pasting from a copied *path* instead, including inserting the full `file:///` address with nothing selected. It's shared mainly as an example and isn't in Bike's extensions registry.
+
 ## Use
 
 1. In Finder, select a file or folder and press **Option-Command-C** (Copy as Pathname).
@@ -32,10 +34,6 @@ Bike already uses Option-Command-V for **Edit > Paste > Paste as Link**. This ex
 In every other case, such as a file copied in Finder with plain Command-C, or whole rows selected, it leaves the key to Bike and Paste as Link works as usual. Paste as Link is also always available from the Edit menu, and turning the extension off gives the shortcut back to Bike completely.
 
 ## Install
-
-In Bike, open **Extensions Explorer > Browse**, find Paste File Link and click Install.
-
-To install by hand:
 
 1. Download `paste-file-link.bkext.zip` from the [latest release](../../releases/latest) and unzip it.
 2. Drag `paste-file-link.bkext` into Extensions Explorer and check that it's turned on.
